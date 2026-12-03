@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Predictor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+<div class="container mt-5">
+<div class="card p-4 shadow">
+
+<h3 class="text-center">🎓 Student Performance Predictor</h3>
+
+<form action="/predict" method="post">
+
+<input class="form-control mt-2" name="attendance" placeholder="Attendance %" required>
+<input class="form-control mt-2" name="internal" placeholder="Internal Marks" required>
+<input class="form-control mt-2" name="assignment" placeholder="Assignment Score" required>
+<input class="form-control mt-2" name="study" placeholder="Study Hours per Week" required>
+<input class="form-control mt-2" name="hackathon" placeholder="Hackathon Count" required>
+<input class="form-control mt-2" name="gpa" placeholder="GPA" required>
+
+<select class="form-control mt-2" name="sports">
+    <option value="Yes">Sports Participation</option>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+</select>
+
+<select class="form-control mt-2" name="club">
+    <option value="Yes">Club Activity</option>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+</select>
+
+<button class="btn btn-primary mt-3 w-100">Predict</button>
+
+</form>
+</div>
+</div>
+</body>
+</html>
